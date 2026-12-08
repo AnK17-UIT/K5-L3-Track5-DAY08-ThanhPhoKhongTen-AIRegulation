@@ -1,0 +1,32 @@
+ma,luat,can_cu,vai,ap_dung,noi_dung
+EU-RM,EU,Điều 9,NHA_CUNG_CAP,CAO,Hệ thống quản lý rủi ro suốt vòng đời
+EU-DG,EU,Điều 10,NHA_CUNG_CAP,CAO,"Quản trị dữ liệu huấn luyện, kiểm định, kiểm thử: phù hợp, đại diện, xét thiên lệch"
+EU-TD,EU,Điều 11,NHA_CUNG_CAP,CAO,Hồ sơ kỹ thuật
+EU-LOG,EU,Điều 12,NHA_CUNG_CAP,CAO,Hệ thống tự ghi nhật ký sự kiện
+EU-TR,EU,Điều 13,NHA_CUNG_CAP,CAO,"Hướng dẫn sử dụng, thông tin minh bạch cho bên triển khai"
+EU-HO,EU,Điều 14,NHA_CUNG_CAP,CAO,Thiết kế để con người giám sát và can thiệp được
+EU-ACC,EU,Điều 15,NHA_CUNG_CAP,CAO,"Độ chính xác, độ bền, an ninh mạng"
+EU-QMS,EU,Điều 17,NHA_CUNG_CAP,CAO,Hệ thống quản lý chất lượng
+EU-AR,EU,Điều 22,NHA_CUNG_CAP,CAO,Đại diện được ủy quyền tại EU (nhà cung cấp ngoài EU)
+EU-CA,EU,Điều 43,NHA_CUNG_CAP,CAO,Đánh giá sự phù hợp trước khi đưa ra thị trường
+EU-REG,EU,Điều 49,NHA_CUNG_CAP,CAO,Đăng ký vào cơ sở dữ liệu của EU
+EU-PMM,EU,Điều 72,NHA_CUNG_CAP,CAO,Giám sát sau khi đưa ra thị trường
+EU-INC,EU,Điều 73,NHA_CUNG_CAP,CAO,Báo cáo sự cố nghiêm trọng
+EU-D-USE,EU,Điều 26(1),BEN_TRIEN_KHAI,CAO,Dùng theo hướng dẫn sử dụng của nhà cung cấp
+EU-D-HO,EU,Điều 26(2),BEN_TRIEN_KHAI,CAO,"Giao người có năng lực, thẩm quyền giám sát hệ thống"
+EU-D-LOG,EU,Điều 26(6),BEN_TRIEN_KHAI,CAO,"Lưu nhật ký do hệ thống tạo ra, ít nhất 6 tháng"
+EU-D-WORK,EU,Điều 26(7),BEN_TRIEN_KHAI,CAO,Thông báo người lao động và đại diện của họ trước khi dùng tại nơi làm việc
+EU-D-INFO,EU,Điều 26(11),BEN_TRIEN_KHAI,CAO,Thông báo cho người bị hệ thống ra hoặc hỗ trợ ra quyết định
+EU-FRIA,EU,Điều 27,BEN_TRIEN_KHAI,CAO,"Đánh giá tác động tới quyền cơ bản (cơ quan công, dịch vụ công, tín dụng, bảo hiểm nhân thọ và sức khỏe)"
+EU-T50-1,EU,Điều 50(1),NHA_CUNG_CAP,MINH_BACH,Cho người dùng biết họ đang tương tác với hệ thống AI
+EU-T50-2,EU,Điều 50(2),NHA_CUNG_CAP,MINH_BACH,Đánh dấu nội dung tổng hợp ở dạng máy đọc được
+EU-T50-4,EU,Điều 50(4),BEN_TRIEN_KHAI,MINH_BACH,Công bố nội dung giả mạo sâu (deepfake) là do AI tạo hoặc chỉnh sửa
+VN-PL,VN,Điều 10,NHA_CUNG_CAP,MOI_MUC,Tự phân loại trước khi đưa vào sử dụng; với mức cao và trung bình: lập hồ sơ phân loại và thông báo qua Cổng một cửa
+VN-MB,VN,Điều 11,CA_HAI,TRUNG_BINH,Minh bạch: người dùng biết đang tương tác với AI; gắn nhãn nội dung do AI tạo
+VN-SC,VN,Điều 12,CA_HAI,CAO,"Quản lý, xử lý và báo cáo sự cố"
+VN-CA,VN,Điều 13,NHA_CUNG_CAP,CAO,Đánh giá sự phù hợp trước khi đưa vào sử dụng
+VN-HS,VN,Điều 14,NHA_CUNG_CAP,CAO,"Lập, lưu hồ sơ kỹ thuật và nhật ký hoạt động"
+VN-HO,VN,Điều 14,CA_HAI,CAO,Bảo đảm giám sát và can thiệp của con người
+VN-GT,VN,Điều 14,CA_HAI,CAO,"Giải trình với cơ quan nhà nước về mục đích, nguyên lý, dữ liệu đầu vào, biện pháp kiểm soát rủi ro"
+VN-DD,VN,Điều 14,NHA_CUNG_CAP,CAO,Đầu mối liên hệ hoặc đại diện được ủy quyền tại Việt Nam (nhà cung cấp nước ngoài)
+VN-TC,VN,"Quy định về rủi ro trung bình, thấp",CA_HAI,THAP,Khuyến khích áp dụng tiêu chuẩn kỹ thuật về AI (không bắt buộc)

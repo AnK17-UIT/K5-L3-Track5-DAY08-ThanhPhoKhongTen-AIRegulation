@@ -1,0 +1,9 @@
+ma,hoat_dong
+N1,Ban hành chính sách AI và quy định ai được phê duyệt hệ thống rủi ro cao
+N2,Lập danh mục hệ thống AI và xác định người bị ảnh hưởng của từng hệ thống
+N3,"Đo tỷ lệ duyệt theo giới, nhóm tuổi của DriverFast trên tập kiểm thử"
+N4,Quyết định huấn luyện lại hay dừng mô hình khi chỉ số vượt ngưỡng
+N5,Đào tạo nhân viên về trách nhiệm khi dùng AI
+N6,Mô tả bối cảnh sử dụng và các giới hạn đã biết của mô hình
+N7,Tấn công thử (red-team) chatbot và ghi lại lỗi tìm được
+N8,Lập kế hoạch ứng phó sự cố và kênh khiếu nại cho người bị ảnh hưởng

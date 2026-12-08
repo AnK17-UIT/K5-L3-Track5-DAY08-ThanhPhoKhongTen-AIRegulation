@@ -1,0 +1,11 @@
+ma,he_thong,mo_ta,ai_xay_dung,ai_dung,thi_truong
+U01,DriverFast,Mô hình đề xuất duyệt hay từ chối hồ sơ ứng tuyển tài xế (Ngày 7). CaseCo dùng nội bộ và bán dạng phần mềm thuê bao cho một hãng taxi ở Berlin,CaseCo,Phòng Tuyển dụng của CaseCo; hãng taxi ở Berlin,"VN, EU"
+U02,SafeScore,Điểm an toàn từ dữ liệu lái xe; điểm thấp làm giảm thưởng và có thể dẫn tới tạm ngừng tài khoản tài xế. Sắp mở ở Ba Lan,CaseCo,Phòng Vận hành tài xế của CaseCo,"VN, EU"
+U03,Chatbot hỗ trợ khách,CaseCo tích hợp một mô hình ngôn ngữ lớn của nhà cung cấp nước ngoài để trả lời khách trên app ở Việt Nam và Ba Lan,"CaseCo, trên mô hình của bên thứ ba",Khách hàng,"VN, EU"
+U04,FaceCheck,"Đối chiếu khuôn mặt tài xế với ảnh hồ sơ (1:1) trước mỗi ca, để chắc đúng người lái. Mua của FaceCheck Pte. Ltd. (Singapore)",FaceCheck Pte. Ltd.,CaseCo,"VN, EU"
+U05,MoodCam,"Camera trong xe suy luận cảm xúc “cáu giận” của tài xế để chấm điểm thái độ phục vụ, đề xuất thí điểm ở Ba Lan",CaseCo,Phòng Vận hành tài xế của CaseCo,EU
+U06,Phát hiện gian lận,Mô hình chấm điểm cuốc xe bất thường; điểm cao thì tự động khóa tài khoản tài xế và giữ tiền cuốc trong 7 ngày chờ xem xét,CaseCo,Nhóm Quản lý rủi ro của CaseCo,"VN, EU"
+U07,Định giá động,"Mô hình học máy điều chỉnh giá theo cung cầu từng khu vực, chỉ chạy trên app ở Việt Nam",CaseCo,CaseCo,VN
+U08,PayLater,"Mô hình chấm điểm tín dụng do CaseCo xây, một ngân hàng ở Việt Nam dùng để tự động quyết định cho tài xế vay mua xe máy điện",CaseCo,Ngân hàng đối tác,VN
+U09,Robotaxi,Thí điểm xe tự lái mức cao chở khách ở một khu đô thị tại Hà Nội; phần mềm lái mua của một hãng nước ngoài,Hãng xe tự lái nước ngoài,CaseCo,VN
+U10,Quảng cáo “tài xế ảo”,"Video quảng cáo do AI tạo, có một “tài xế” trông như người thật kể chuyện làm việc cho CaseCo; đăng ở Việt Nam và Ba Lan",Công cụ tạo video của bên thứ ba,Phòng Marketing của CaseCo,"VN, EU"
