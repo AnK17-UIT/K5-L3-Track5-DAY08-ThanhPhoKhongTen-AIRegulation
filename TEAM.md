@@ -10,14 +10,14 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | EU · U01–U03 · rà căn cứ EU của capstone |
-| 2 | | | | Hai luật · U04–U06 · bảng xếp loại capstone |
-| 3 | | | | NIST · U07–U09 · ghi chép Lab 8 · danh mục AI |
-| 4 | | | | Hai ca biên · U10 · ghép ma trận · Charter và kiểm tra cuối |
+| 1 | @AnK17-UIT | | | EU · U01–U03 · rà căn cứ EU của capstone |
+| 2 | @Jay-Gabriel | | | Hai luật · U04–U06 · bảng xếp loại capstone |
+| 3 | @thbao4545 | | | NIST · U07–U09 · ghi chép Lab 8 · danh mục AI |
+| 4 | @NguyenQuangDunghe161764 | | | Hai ca biên · U10 · ghép ma trận · Charter và kiểm tra cuối |
 
 ## Cách bắt đầu
 
-Mỗi người nhận một số TV1–TV4 trong chat nhóm và báo tên GitHub. TV4 cập nhật danh sách trên. Từ thư mục repo, mỗi người chạy `git switch main`, `git pull --ff-only origin main` rồi `python3 check_setup.py`. Các mốc dưới đây tính từ đầu buổi.
+TV1–TV4 tương ứng với số thứ tự trong bảng thành viên. Từ thư mục repo, mỗi người chạy `git switch main`, `git pull --ff-only origin main` rồi `python3 check_setup.py`. Các mốc dưới đây tính từ đầu buổi.
 
 | Người | Việc có thể bắt đầu ngay | Bàn giao cho nhóm |
 |---|---|---|
