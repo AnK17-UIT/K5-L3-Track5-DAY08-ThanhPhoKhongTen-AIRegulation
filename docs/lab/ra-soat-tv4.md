@@ -2,23 +2,31 @@
 
 Bản thảo để nhóm rà và chốt nội dung trước khi cập nhật bài nộp. Người tổng hợp đề xuất là Nguyễn Quang Dũng (TV4). Các file bài nộp tiếp tục là bản làm việc của nhóm.
 
+## Tình trạng tại commit c521582
+
+Đã ghép U01–U06 và U10 vào `main`. Khi chạy `python -m labkit --capstone` trên bản sao của commit này, bảng capstone đã qua kiểm tra hình thức với đủ 12 hệ thống. Còn ba lỗi hình thức:
+
+- [Ma trận](../../ngay-08/ma-tran.csv) thiếu U07–U09.
+- [Tranh luận](../../ngay-08/tranh-luan.md) còn tám chỗ trống cho U02 và U06.
+- [Charter](../../capstone/van-hanh/charter-v0.md#tuân-thủ-pháp-luật-về-ai) còn dòng giữ chỗ Ngày 8.
+
 ## Ma trận nghĩa vụ
 
 | Mã | Nội dung cần nhóm xác nhận |
 | --- | --- |
-| U04 · FaceCheck | TV2 gửi dòng CSV. Xác nhận mục đích xác minh 1:1, phạm vi xử lý hình ảnh và quy trình khi xác minh thất bại. |
-| U05 · MoodCam | Giữ thẻ gốc thí điểm ở Ba Lan. Hỏi giảng viên cách ghi `muc_vn` vì bộ mã Việt Nam của ma trận chưa có giá trị ngoài phạm vi. |
-| U06 · Phát hiện gian lận | TV2 gửi dòng CSV đã chốt. Kiểm tra danh sách 18 mã EU bên dưới theo kết luận của nhóm và đối chiếu thời điểm con người có thể can thiệp. |
+| U04 · FaceCheck | Đã ghép dòng TV2. Xác nhận mục đích xác minh 1:1, phạm vi xử lý hình ảnh và quy trình khi xác minh thất bại. |
+| U05 · MoodCam | Đã ghép dòng TV2 cho thẻ Ba Lan. Ô `can_cu_vn` ghi rõ cách xử lý tạm của TV2 cho `muc_vn`. Nhóm có thể nhờ giảng viên xác nhận quy ước này. |
+| U06 · Phát hiện gian lận | Đã ghép dòng TV2. Đối chiếu các mã EU trong ma trận với căn cứ nhóm chốt và kiểm tra thời điểm con người có thể can thiệp. |
 | U07 · Định giá động | TV3 gửi dòng CSV. Xác nhận màn hình giá thông báo thế nào về việc tính giá tự động. |
 | U08 · PayLater | TV3 gửi dòng CSV. Ngân hàng cần xác nhận khoản cấp tín dụng từ 50 triệu đồng trở lên có được xử lý hay không, và quyết định cuối cùng có qua phê duyệt độc lập trước khi cấp tín dụng hoặc giải ngân hay không. |
 | U09 · Robotaxi | TV3 gửi dòng CSV. Kiểm tra hồ sơ thí điểm, bằng chứng đánh giá sự phù hợp của nhà cung cấp và kết quả thử dừng khẩn cấp. |
-| U10 · Quảng cáo tài xế ảo | Dũng đã chốt đề xuất và dòng đã qua kiểm tra hình thức trên bản sao. Marketing cần xác minh nguồn hình ảnh, giọng nói và khả năng người xem nhầm lời kể là thật. |
+| U10 · Quảng cáo tài xế ảo | Đã ghép dòng TV4 tại `c521582`. Marketing cần xác minh nguồn hình ảnh, giọng nói và khả năng người xem nhầm lời kể là thật. |
 
-[Thẻ tình huống](../../du-lieu/the-tinh-huong.csv) · [Danh mục mã nghĩa vụ](../../du-lieu/nghia-vu.csv) · [Ghi chép của TV3](../../ngay-08/lab-8.md)
+[Thẻ tình huống](../../du-lieu/the-tinh-huong.csv) · [Danh mục mã nghĩa vụ](../../du-lieu/nghia-vu.csv) · [Ghi chú của TV2](../../ngay-08/ghi-chu-tv2.md) · [Ghi chép của TV3](../../ngay-08/lab-8.md)
 
-### U06 · Danh sách mã do nhóm đề xuất
+### U06 · Danh sách mã TV4 đã rà
 
-Danh sách có 18 mã duy nhất. Hàm kiểm tra của lab đã chấp nhận danh sách theo vai và bậc ghi trong bản đề xuất. Nhóm vẫn cần chốt căn cứ Phụ lục III điểm 4(b).
+Danh sách dưới đây có 18 mã duy nhất và đã qua kiểm tra hình thức theo vai và bậc trong bản đề xuất của TV4. Đối chiếu với dòng TV2 đã ghép khi nhóm chốt căn cứ Phụ lục III điểm 4(b).
 
 ```text
 EU-RM;EU-DG;EU-TD;EU-LOG;EU-TR;EU-HO;EU-ACC;EU-QMS;EU-AR;EU-CA;EU-REG;EU-PMM;EU-INC;EU-D-USE;EU-D-HO;EU-D-LOG;EU-D-WORK;EU-D-INFO
@@ -37,7 +45,7 @@ U10,BEN_TRIEN_KHAI,MINH_BACH,"Điều 50(4). Video quảng cáo do AI tạo có 
 ## Hai ca biên và biến thể thảo luận
 
 - **U02 · SafeScore.** Đối chiếu mục đích an toàn với cách điểm cá nhân ảnh hưởng đến thưởng và quyền truy cập tài khoản. Hỏi Pháp chế liệu quan hệ hợp đồng và việc dùng điểm có thuộc Phụ lục III điểm 4(b), và việc chấm điểm hành vi từng tài xế có cấu thành lập hồ sơ cá nhân theo Điều 6(3) hay không.
-- **U06 · Phát hiện gian lận.** Đối chiếu mục đích chấm điểm cuốc xe với tác động thực tế là tự động khóa tài khoản và giữ tiền trước khi có người xem xét. Hỏi Pháp chế liệu biện pháp này có ảnh hưởng đến điều kiện làm việc theo điểm 4(b), và đánh giá thay đổi thế nào nếu người có thẩm quyền phải duyệt trước.
+- **U06 · Phát hiện gian lận.** Thẻ gốc ghi điểm cao kích hoạt tự động khóa tài khoản và giữ tiền cuốc trong bảy ngày chờ xem xét. Ghi chú TV2 nhắc “điểm thấp” trong một lập luận. Khi viết tranh luận, dùng dữ kiện từ thẻ. Hỏi Pháp chế liệu biện pháp này có ảnh hưởng đến điều kiện làm việc theo điểm 4(b), và đánh giá thay đổi thế nào nếu người có thẩm quyền phải duyệt trước.
 - **U05 · Biến thể giả định chỉ thí điểm tại Việt Nam.** Giả định hệ thống và đầu ra đều chỉ dùng tại Việt Nam. Nếu điểm chỉ dùng để đào tạo và góp ý, nhóm có thể xem xét kiểm thử sau khi xác định căn cứ xử lý hình ảnh và thông báo cho tài xế. Nếu điểm ảnh hưởng đến thưởng, nhận cuốc hoặc tài khoản, cần rà tác động và quy trình khiếu nại. Bản đề xuất hoãn dùng dữ liệu thật đến khi Pháp chế rà căn cứ thu thập và xử lý hình ảnh. U05 Ba Lan vẫn là tình huống dùng trong ma trận.
 
 [Điều 6 EU AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6) · [Phụ lục III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3) · [Luật AI Việt Nam](https://vanban.chinhphu.vn/?docid=216334&pageid=27160)
@@ -45,7 +53,7 @@ U10,BEN_TRIEN_KHAI,MINH_BACH,"Điều 50(4). Video quảng cáo do AI tạo có 
 ## Charter · Nội dung chờ nhóm chốt
 
 - **Thị trường:** Việt Nam và EU. Các thẻ có trường hợp ở Ba Lan và Đức.
-- **Số hệ thống theo từng luật:** Lấy từ bảng xếp loại capstone theo mã A sau khi TV2 hoàn tất. Các con số dự kiến từ ma trận Lab 8 cần giữ riêng cho đến lúc đối chiếu.
+- **Số hệ thống theo từng luật:** Bảng xếp loại capstone tại `c521582` có 12 hệ thống. Đếm các ô ghi `CAO` cho kết quả EU có 3 hệ thống (A05, A08, A10), Việt Nam có 0. Đây là số đọc từ bảng capstone theo mã A. Ma trận 10 thẻ của Lab 8 có phạm vi hệ thống khác.
 - **Trách nhiệm:** Chủ hệ thống thực hiện phân loại, phụ trách tuân thủ rà căn cứ, nhóm kỹ thuật cung cấp bằng chứng. Nhóm cần xác nhận chức danh có thẩm quyền ký.
 - **Ba ưu tiên đề xuất:** Chặn hoạt động thuộc hành vi bị cấm, kiểm tra thông báo và nhãn trước khi công bố, và hoàn thành hoặc kiểm tra bằng chứng đánh giá sự phù hợp theo vai. Ghi riêng hạn nội bộ với hạn pháp lý. Xác nhận ngày bắt đầu vận hành trước khi áp dụng mốc chuyển tiếp của Việt Nam.
 - **Khung quản lý đề xuất:** NIST AI RMF 1.0. Dùng GOVERN để phân công, MAP để xác định bối cảnh, MEASURE để kiểm thử, và MANAGE để xử lý rủi ro và theo dõi sự cố.
@@ -54,7 +62,9 @@ U10,BEN_TRIEN_KHAI,MINH_BACH,"Điều 50(4). Video quảng cáo do AI tạo có 
 
 ## Trước khi chốt bản nộp
 
-- [ ] Nhận đủ các dòng U04–U09 đã chốt, gồm hướng dẫn cho ô `muc_vn` của U05.
-- [ ] Chốt hai ca biên và đưa U10 đã kiểm tra vào ma trận.
-- [ ] Đối chiếu Charter với bảng xếp loại capstone và xác nhận người ký.
+- [x] Ghép các dòng U04–U06 và U10.
+- [x] Đối chiếu số liệu Charter với bảng xếp loại capstone.
+- [ ] Nhận và ghép các dòng U07–U09 đã chốt.
+- [ ] Chốt hai ca biên trong file tranh luận.
+- [ ] Chốt mục Ngày 8 trong Charter và xác nhận người ký.
 - [ ] Chạy `python scripts/kiem_ma_tran.py` và `python -m labkit --capstone` trên bản đã ghép.
