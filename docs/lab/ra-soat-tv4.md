@@ -2,11 +2,10 @@
 
 Bản thảo để nhóm rà và chốt nội dung trước khi cập nhật bài nộp. Người tổng hợp đề xuất là Nguyễn Quang Dũng (TV4). Các file bài nộp tiếp tục là bản làm việc của nhóm.
 
-## Tình trạng tại commit c521582
+## Tình trạng tại commit db8883e
 
-Đã ghép U01–U06 và U10 vào `main`. Khi chạy `python -m labkit --capstone` trên bản sao của commit này, bảng capstone đã qua kiểm tra hình thức với đủ 12 hệ thống. Còn ba lỗi hình thức:
+Đã ghép đủ U01–U10 vào `main`, gồm U07–U09 của TV3. [Báo cáo ma trận](../../ket-qua/ma-tran-nghia-vu.md) cũng đã được cập nhật. Khi chạy `python -m labkit --capstone` trên bản sao của commit này, ma trận đủ 10 thẻ và bảng capstone đủ 12 hệ thống đều qua kiểm tra hình thức. Còn hai lỗi hình thức:
 
-- [Ma trận](../../ngay-08/ma-tran.csv) thiếu U07–U09.
 - [Tranh luận](../../ngay-08/tranh-luan.md) còn tám chỗ trống cho U02 và U06.
 - [Charter](../../capstone/van-hanh/charter-v0.md#tuân-thủ-pháp-luật-về-ai) còn dòng giữ chỗ Ngày 8.
 
@@ -17,9 +16,9 @@ Bản thảo để nhóm rà và chốt nội dung trước khi cập nhật bà
 | U04 · FaceCheck | Đã ghép dòng TV2. Xác nhận mục đích xác minh 1:1, phạm vi xử lý hình ảnh và quy trình khi xác minh thất bại. |
 | U05 · MoodCam | Đã ghép dòng TV2 cho thẻ Ba Lan. Ô `can_cu_vn` ghi rõ cách xử lý tạm của TV2 cho `muc_vn`. Nhóm có thể nhờ giảng viên xác nhận quy ước này. |
 | U06 · Phát hiện gian lận | Đã ghép dòng TV2. Đối chiếu các mã EU trong ma trận với căn cứ nhóm chốt và kiểm tra thời điểm con người có thể can thiệp. |
-| U07 · Định giá động | TV3 gửi dòng CSV. Xác nhận màn hình giá thông báo thế nào về việc tính giá tự động. |
-| U08 · PayLater | TV3 gửi dòng CSV. Ngân hàng cần xác nhận khoản cấp tín dụng từ 50 triệu đồng trở lên có được xử lý hay không, và quyết định cuối cùng có qua phê duyệt độc lập trước khi cấp tín dụng hoặc giải ngân hay không. |
-| U09 · Robotaxi | TV3 gửi dòng CSV. Kiểm tra hồ sơ thí điểm, bằng chứng đánh giá sự phù hợp của nhà cung cấp và kết quả thử dừng khẩn cấp. |
+| U07 · Định giá động | Đã ghép dòng TV3. Xác nhận màn hình giá thông báo thế nào về việc tính giá tự động. |
+| U08 · PayLater | Đã ghép dòng TV3. Ngân hàng cần xác nhận khoản cấp tín dụng từ 50 triệu đồng trở lên có được xử lý hay không, và quyết định cuối cùng có qua phê duyệt độc lập trước khi cấp tín dụng hoặc giải ngân hay không. |
+| U09 · Robotaxi | Đã ghép dòng TV3. Kiểm tra hồ sơ thí điểm, bằng chứng đánh giá sự phù hợp của nhà cung cấp và kết quả thử dừng khẩn cấp. |
 | U10 · Quảng cáo tài xế ảo | Đã ghép dòng TV4 tại `c521582`. Marketing cần xác minh nguồn hình ảnh, giọng nói và khả năng người xem nhầm lời kể là thật. |
 
 [Thẻ tình huống](../../du-lieu/the-tinh-huong.csv) · [Danh mục mã nghĩa vụ](../../du-lieu/nghia-vu.csv) · [Ghi chú của TV2](../../ngay-08/ghi-chu-tv2.md) · [Ghi chép của TV3](../../ngay-08/lab-8.md)
@@ -64,7 +63,7 @@ U10,BEN_TRIEN_KHAI,MINH_BACH,"Điều 50(4). Video quảng cáo do AI tạo có 
 
 - [x] Ghép các dòng U04–U06 và U10.
 - [x] Đối chiếu số liệu Charter với bảng xếp loại capstone.
-- [ ] Nhận và ghép các dòng U07–U09 đã chốt.
+- [x] Nhận và ghép các dòng U07–U09, cập nhật báo cáo, kiểm tra ma trận đủ 10 thẻ.
 - [ ] Chốt hai ca biên trong file tranh luận.
 - [ ] Chốt mục Ngày 8 trong Charter và xác nhận người ký.
-- [ ] Chạy `python scripts/kiem_ma_tran.py` và `python -m labkit --capstone` trên bản đã ghép.
+- [ ] Chạy lại `python -m labkit --capstone` sau khi chốt tranh luận và Charter.
